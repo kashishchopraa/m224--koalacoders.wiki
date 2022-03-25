@@ -1,0 +1,11 @@
+Hosting Plan: Raspberry Pi…
+
+Data/Data Privacy: 
+
+	-Budget Tracker: User enters personal money and earnings information, admin should not see personal financial information, database should be encrypted
+		-Implement login credentials to ensure absolute privacy
+
+Github License
+	-MIT License: It is business and open-source friendly, and code can easily be shared but credit needs to be given. Money can still be made off of creations
+
+Key Workflow: 
