@@ -1,5 +1,6 @@
 
-Hosting Plan: Raspberry Pi
+Hosting Plan: Raspberry Pi.
+    Use same deployment techniques as Tri 1, host website on Freenom domain
 
 Data/Data Privacy: 
 	
@@ -9,4 +10,3 @@ Data/Data Privacy:
 Github License
 	-MIT License: It is business and open-source friendly, and code can easily be shared but credit needs to be given. Money can still be made off of creations
 
-Key Workflow: 
