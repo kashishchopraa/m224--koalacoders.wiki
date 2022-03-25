@@ -1,8 +1,8 @@
-Hosting Plan: Raspberry Pi…
+Hosting Plan: Raspberry Pi
 
 Data/Data Privacy: 
-
-	-Budget Tracker: User enters personal money and earnings information, admin should not see personal financial information, database should be encrypted
+	
+    Budget Tracker: User enters personal money and earnings information, admin should not see personal financial information, database should be encrypted
 		-Implement login credentials to ensure absolute privacy
 
 Github License
