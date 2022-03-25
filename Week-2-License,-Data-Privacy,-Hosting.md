@@ -1,5 +1,5 @@
 
-Hosting Plan: Raspberry Pi.
+Hosting Plan: AWS 
     Use same deployment techniques as Tri 1, host website on Freenom domain
 
 Data/Data Privacy: 
